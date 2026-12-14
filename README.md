@@ -6,9 +6,9 @@ Traverse the string and count each character.
 Traverse the string again.
 Return the index of the first character whose frequency is 1.
 If no unique character is found, return -1.
-Language: Java
-Time Complexity: O(n)
-Space Complexity: O(1)
+Language: Java 
+Time Complexity: O(n) 
+Space Complexity: O(1) 
 Platform: LeetCode
 
 Sample Input and Output
